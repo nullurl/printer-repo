@@ -4,7 +4,11 @@
 [![rank](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907/nullurl/printer-repo/rank.svg)](https://make.fun/bounty/u-mang-the-printer-finally-answers-8fbf0907/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-printer-finally-answers-8fbf0907)
 [![reward](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907/nullurl/printer-repo/reward.svg)](https://make.fun/bounty/u-mang-the-printer-finally-answers-8fbf0907?utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-printer-finally-answers-8fbf0907)
 
-The office printer finally answers: 41,208 pages printed, two jams, both your fault. Not broken. Disappointed.
+The office printer finally answers back: 41,208 pages printed, two paper jams — both your fault. It is not broken. It is disappointed.
+
+## How it works
+
+`main.ts` reads `entry.txt`, checks it against the 240-character limit, and writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`). It reads the copy back to confirm nothing was truncated.
 
 ## Run it
 
